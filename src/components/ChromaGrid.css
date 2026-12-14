@@ -72,6 +72,28 @@
     display: block;
 }
 
+#writing .chroma-img-wrapper:not(.chroma-more-card__image) {
+    flex: none;
+    min-height: 0;
+    aspect-ratio: 1;
+}
+
+#writing .chroma-img-wrapper:not(.chroma-more-card__image) img {
+    position: absolute;
+    inset: 10px;
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+    min-height: 0;
+}
+
+@media (max-width: 768px) {
+    #writing .chroma-img-wrapper:not(.chroma-more-card__image) img {
+        inset: 7px;
+        width: calc(100% - 14px);
+        height: calc(100% - 14px);
+    }
+}
+
 .chroma-info {
     position: relative;
     z-index: 1;

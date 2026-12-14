@@ -104,100 +104,144 @@ export const FEATURED_LIGHTTRACE = getLighttraceLibrary().filter(item => item &&
 
 export const CONTENT_ARTICLES = [
     {
-        id: 'article-python-advanced',
-        title: 'python进阶讲义',
-        description: '基于 Gemini 生成的一份 py 进阶讲义，主要针对 CS61A 的学习者',
-        image: 'photos/photo1.webp',
-        link: 'https://Bamb0oChen.github.io/notes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/UCB%20CS61A/python%E5%9F%BA%E7%A1%80/',
-        comment: '学习天地',
-        tags: ['学习天地', '编程技术', 'Python'],
-        date: '2026-02-10',
-        featured: true,
-        pinned: true
+        "id": "article-machine-level",
+        "title": "机器级编程",
+        "description": "从指令集、汇编到过程调用，理解程序在机器上怎样执行。",
+        "image": "https://bamb0ochen.com/notes/images/2026-09-22-10-54-34.png",
+        "link": "https://bamb0ochen.com/notes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/CMU%20CSAPP/Part%202%20Machine%20Level%20Programming/",
+        "comment": "计算机科学",
+        "tags": [
+            "计算机科学",
+            "CSAPP",
+            "汇编"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-amusement-park',
-        title: '我们为什么要去游乐园',
-        description: '记录于高中去游乐园后的返程',
-        image: 'photos/optimized/photo2.webp',
-        link: 'https://Bamb0oChen.github.io/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%96%87%E5%AD%A6%E6%84%9F%E6%82%9F/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E4%BB%AC%E8%A6%81%E5%8E%BB%E6%B8%B8%E4%B9%90%E5%9B%AD/',
-        comment: '感性空间',
-        tags: ['感性空间', '随笔'],
-        date: '2026-02-10',
-        featured: true,
-        pinned: false
+        "id": "article-hpc-hardware",
+        "title": "超算硬件基础",
+        "description": "从 CPU、缓存与内存层级认识高性能计算的硬件基础。",
+        "image": "https://bamb0ochen.com/notes/images/Intel_Core_i9-13900K-Die_Shot.jpg",
+        "link": "https://bamb0ochen.com/notes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/ZJU%20HPC101/Lecture%202%20%E8%B6%85%E7%AE%97%E7%A1%AC%E4%BB%B6%E5%9F%BA%E7%A1%80I/",
+        "comment": "计算机科学",
+        "tags": [
+            "计算机科学",
+            "HPC",
+            "硬件"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-cet6',
-        title: 'CET-6正课笔记',
-        description: '记录六级正课的听力、阅读、写作笔记，持续更新中',
-        image: 'photos/optimized/photo3.webp',
-        link: 'https://Bamb0oChen.github.io/notes/%E8%8B%B1%E6%96%87%E5%AD%A6%E4%B9%A0/CET-6/%E7%B4%A2%E5%BC%95/',
-        comment: '学习天地',
-        tags: ['学习天地', '英语'],
-        date: '2026-02-14',
-        featured: true,
-        pinned: false
+        "id": "article-soft-router",
+        "title": "软路由实验",
+        "description": "从双网口连接到路由转发，记录软路由的搭建与调试。",
+        "image": "photos/writing/soft-router.png",
+        "imagePosition": "0% 50%",
+        "link": "https://bamb0ochen.com/notes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E6%8D%A3%E9%BC%93%E6%8D%A3%E9%BC%93/%E8%BD%AF%E8%B7%AF%E7%94%B1%E5%AE%9E%E9%AA%8C/",
+        "comment": "计算机科学",
+        "tags": [
+            "计算机科学",
+            "网络",
+            "实践"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-hoshizora',
-        title: '星空列车与白的旅行测评',
-        description: '很久没因为一个艺术作品而体会过眼泪决堤了，不过我想这就是一款好的 gal 该做的。',
-        image: 'photos/optimized/photo4.webp',
-        link: 'https://Bamb0oChen.github.io/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%89%B9%E5%88%A4%E6%80%A7%E6%B8%B8%E7%8E%A9/%E6%98%9F%E7%A9%BA%E5%88%97%E8%BD%A6%E4%B8%8E%E7%99%BD%E7%9A%84%E6%97%85%E8%A1%8C%E6%89%B9%E5%88%A4%E6%80%A7%E6%B8%B8%E7%8E%A9%E4%BD%93%E9%AA%8C/',
-        comment: '感性空间',
-        tags: ['感性空间', '游戏', '测评'],
-        date: '2026-02-18',
-        featured: true,
-        pinned: false
+        "id": "article-iphone-security",
+        "title": "iPhone安全设计",
+        "description": "从内核保护与权限隔离，拆解 iPhone 的安全设计。",
+        "image": "photos/writing/iphone-security.png",
+        "imagePosition": "0% 50%",
+        "link": "https://bamb0ochen.com/notes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/%E8%8B%B9%E6%9E%9C%E7%94%9F%E6%80%81/iPhone%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1/",
+        "comment": "计算机科学",
+        "tags": [
+            "计算机科学",
+            "苹果生态",
+            "安全"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-love-letter',
-        title: '“お元気ですか？”——泡沫经济与物哀美学',
-        description: '情书真的是一部很好的电影',
-        image: 'photos/optimized/photo5.webp',
-        link: 'https://Bamb0oChen.github.io/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%96%87%E5%AD%A6%E6%84%9F%E6%82%9F/%E2%80%9C%E3%81%8A%E5%85%83%E6%B0%97%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F%E2%80%9D%E2%80%94%E2%80%94%E6%B3%A1%E6%B2%AB%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%89%A9%E5%93%80%E7%BE%8E%E5%AD%A6/',
-        comment: '感性空间',
-        tags: ['感性空间', '电影'],
-        date: '2026-02-20',
-        featured: true,
-        pinned: false
+        "id": "article-singapore",
+        "title": "坡县随笔",
+        "description": "坡县生活的一页随笔。",
+        "image": "photos/writing/singapore.png",
+        "imagePosition": "15% 50%",
+        "link": "https://bamb0ochen.com/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%80%BB%E7%BB%93/%E5%9D%A1%E5%8E%BF%E9%9A%8F%E7%AC%94/",
+        "comment": "杂谈文章",
+        "tags": [
+            "杂谈文章",
+            "总结"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-nlp-history',
-        title: 'NLP的发展历史，我们怎么让AI读懂我们',
-        description: '纵观发展史，NLP 是 AI 发展中不可或缺的一部分',
-        image: 'photos/photo6.png',
-        link: 'https://Bamb0oChen.github.io/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%8A%80%E6%9C%AF%E6%9D%82%E8%B0%88/NLP%E7%9A%84%E5%8E%86%E5%8F%B2%EF%BC%8C%E6%88%91%E4%BB%AC%E6%80%8E%E4%B9%88%E8%AE%A9%E7%94%B5%E8%84%91%E2%80%9C%E8%AF%BB%E6%87%82%E2%80%9D%E6%88%91%E4%BB%AC/',
-        comment: '编程技术',
-        tags: ['编程技术', 'AI', 'NLP'],
-        date: '2026-02-27',
-        featured: true,
-        pinned: true
+        "id": "article-dream-lantern",
+        "title": "夢灯籠",
+        "description": "あぁ「願ったらなにがしかが叶う」。",
+        "image": "photos/writing/dream-lantern.jpg",
+        "imagePosition": "50% 50%",
+        "link": "https://bamb0ochen.com/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%84%9F%E6%82%9F/%E5%A4%A2%E7%81%AF%E7%B1%A0/",
+        "comment": "杂谈文章",
+        "tags": [
+            "杂谈文章",
+            "感悟",
+            "音乐"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-2025-summary',
-        title: '2025年终总结',
-        description: '虽然有自吹自擂之嫌，但是回望过去的一年，我还是想分享“他”的故事',
-        image: 'photos/photo7.jpg',
-        link: 'https://Bamb0oChen.github.io/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/2025%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/',
-        comment: '一路走来',
-        tags: ['一路走来', '年终总结'],
-        date: '2026-03-01',
-        featured: true,
-        pinned: false
+        "id": "article-love-letter",
+        "title": "“お元気ですか？”——泡沫经济与物哀美学",
+        "description": "情书真的是一部很好的电影。",
+        "image": "photos/optimized/photo5.webp",
+        "imagePosition": "50% 48%",
+        "link": "https://bamb0ochen.com/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%84%9F%E6%82%9F/%E2%80%9C%E3%81%8A%E5%85%83%E6%B0%97%E3%81%A7%E3%81%99%E3%81%8B%EF%BC%9F%E2%80%9D%E2%80%94%E2%80%94%E6%B3%A1%E6%B2%AB%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%89%A9%E5%93%80%E7%BE%8E%E5%AD%A6/",
+        "comment": "杂谈文章",
+        "tags": [
+            "杂谈文章",
+            "感悟",
+            "电影"
+        ],
+        "featured": true,
+        "pinned": false
     },
     {
-        id: 'article-rain-day',
-        title: '那天下雨了',
-        description: '如果再回到那一个下雨天',
-        image: 'photos/optimized/photo8.webp',
-        link: 'https://bamb0ochen.github.io/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%96%87%E5%AD%A6%E6%84%9F%E6%82%9F/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/',
-        comment: '感性空间',
-        tags: ['感性空间', '随笔'],
-        date: '2026-03-02',
-        featured: true,
-        pinned: false
+        "id": "article-happy-birthday",
+        "title": "祝你生日快乐",
+        "description": "为他人准备惊喜的时候，果然是不会觉得累的。",
+        "image": "photos/writing/happy-birthday.png",
+        "imagePosition": "50% 35%",
+        "link": "https://bamb0ochen.com/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%84%9F%E6%82%9F/%E7%A5%9D%E4%BD%A0%E7%94%9F%E6%97%A5%E5%BF%AB%E4%B9%90/",
+        "comment": "杂谈文章",
+        "tags": [
+            "杂谈文章",
+            "感悟"
+        ],
+        "featured": true,
+        "pinned": false
+    },
+    {
+        "id": "article-rain-day",
+        "title": "那天下雨了",
+        "description": "如果再回到那一个下雨天。",
+        "image": "photos/optimized/photo8.webp",
+        "imagePosition": "85% 50%",
+        "link": "https://bamb0ochen.com/notes/%E6%9D%82%E8%B0%88%E6%96%87%E7%AB%A0/%E6%84%9F%E6%82%9F/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/",
+        "comment": "杂谈文章",
+        "tags": [
+            "杂谈文章",
+            "感悟",
+            "随笔"
+        ],
+        "featured": true,
+        "pinned": false
     }
 ];
 
@@ -297,6 +341,14 @@ export const FRIEND_LINKS = [
         avatar: 'https://renly.cn/avatar.webp',
         description: '一位普通的学生',
         note: 'sunmaple老师~'
+    },
+    {
+        id: 'evesunmaple',
+        name: 'Maple サン',
+        url: 'https://www.saroprock.com',
+        avatar: 'https://www.saroprock.com/avatar.png',
+        description: 'Maple（EveSunMaple）的个人主页与技术博客。',
+        note: ''
     }
 ];
 

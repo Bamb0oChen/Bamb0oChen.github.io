@@ -356,10 +356,9 @@ export default function IndexPage() {
             const palette = palettes[index % palettes.length];
             return {
                 image: article.image,
+                imagePosition: article.imagePosition,
                 title: article.title,
                 subtitle: article.description,
-                handle: article.comment,
-                location: (article.tags || []).slice(0, 3).join(' / '),
                 borderColor: palette.border,
                 gradient: palette.gradient,
                 url: article.link

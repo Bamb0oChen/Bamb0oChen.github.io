@@ -1470,7 +1470,7 @@ body {
     }
     #writing .chroma-card { width: auto; min-width: 0; min-height: 0; border-radius: 16px; }
     #writing .chroma-card:hover { transform: none; }
-    #writing .chroma-img-wrapper { flex: none; min-height: 0; padding: 7px; aspect-ratio: 4 / 3; }
+    #writing .chroma-img-wrapper { flex: none; min-height: 0; padding: 7px; aspect-ratio: 1; }
     #writing .chroma-img-wrapper img { min-height: 0; height: 100%; border-radius: 10px; }
     #writing .chroma-info { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 8px 10px 12px; }
     #writing .chroma-info .name { font-size: clamp(14px, 3vw, 17px); line-height: 1.4; overflow-wrap: anywhere; }
