@@ -104,6 +104,28 @@ export const FEATURED_LIGHTTRACE = getLighttraceLibrary().filter(item => item &&
 
 export const CONTENT_ARTICLES = [
     {
+        id: 'article-discussion-cuts',
+        title: '讨论 Cut 1–6',
+        description: '关于流行文化、阅读与照片的几段讨论。',
+        image: 'photos/writing/the-thinker.jpg',
+        imagePosition: '50% 15%',
+        imageCredit: 'Thibsweb · CC BY-SA 4.0',
+        imageSource: 'https://commons.wikimedia.org/wiki/File:Le_Penseur_in_the_Jardin_du_Mus%C3%A9e_Rodin,_Paris_March_2014.jpg',
+        link: 'https://bamb0ochen.com/notes/杂谈文章/感悟/讨论%20Cut%201–6/',
+        featured: true,
+        pinned: false
+    },
+    {
+        id: 'article-hoshizora',
+        title: '星空列车与白的旅行测评',
+        description: '很久没因为一个艺术作品而体会过眼泪决堤了，不过我想这就是一款好的 gal 该做的。',
+        image: 'photos/optimized/photo4.webp',
+        imagePosition: '50% 35%',
+        link: 'https://bamb0ochen.com/notes/杂谈文章/批判性游玩/星空列车与白的旅行批判性游玩体验/',
+        featured: true,
+        pinned: false
+    },
+    {
         "id": "article-machine-level",
         "title": "机器级编程",
         "description": "从指令集、汇编到过程调用，理解程序在机器上怎样执行。",

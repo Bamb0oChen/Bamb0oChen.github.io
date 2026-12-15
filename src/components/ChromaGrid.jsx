@@ -105,6 +105,8 @@ export default function ChromaGrid({
                         <h3 className="name">{item.title}</h3>
                         {item.handle && <span className="handle">{item.handle}</span>}
                         <p className="role">{item.subtitle}</p>
+                        {item.imageCredit && <a className="role" href={item.imageSource} target="_blank" rel="noopener noreferrer"
+                            onClick={event => event.stopPropagation()}>{item.imageCredit}</a>}
                         {item.location && <span className="location">{item.location}</span>}
                     </footer>
                 </article>

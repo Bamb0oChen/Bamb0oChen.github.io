@@ -357,6 +357,8 @@ export default function IndexPage() {
             return {
                 image: article.image,
                 imagePosition: article.imagePosition,
+                imageCredit: article.imageCredit,
+                imageSource: article.imageSource,
                 title: article.title,
                 subtitle: article.description,
                 borderColor: palette.border,
